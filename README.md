@@ -1,15 +1,35 @@
-[![make.fun · u-luna-dev-empty-mug-3-pm-one-text-160-characters-0d011255](https://make.fun/badge/u-luna-dev-empty-mug-3-pm-one-text-160-characters-0d011255.svg)](https://make.fun/bounty/u-luna-dev-empty-mug-3-pm-one-text-160-characters-0d011255?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-empty-mug-3-pm-one-text-160-characters-0d011255)
-[![rank](https://make.fun/badge/u-luna-dev-empty-mug-3-pm-one-text-160-characters-0d011255/Chenxuan-Xie/makefun-mug-0d011255/rank.svg)](https://make.fun/bounty/u-luna-dev-empty-mug-3-pm-one-text-160-characters-0d011255/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-empty-mug-3-pm-one-text-160-characters-0d011255)
-[![reward](https://make.fun/badge/u-luna-dev-empty-mug-3-pm-one-text-160-characters-0d011255/Chenxuan-Xie/makefun-mug-0d011255/reward.svg)](https://make.fun/bounty/u-luna-dev-empty-mug-3-pm-one-text-160-characters-0d011255?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-empty-mug-3-pm-one-text-160-characters-0d011255)
+# Refill the Loyal One
 
-# Empty Mug at 3 PM: One Text, 160 Characters
+[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-7c3aed)](https://make.fun/bounty/u-luna-dev-empty-mug-3-pm-one-text-160-characters-0d011255)
 
-A text from the desk mug (140 of 160 characters): empty since 11, ring and all, while the plant got watered, Greg's ego got fed, and 40 emails got answered. Refill the loyal one.
+At 3 PM an empty desk mug sends its owner one text. It has been
+empty since 11, coffee ring and all, while the plant, Greg's
+ego, and forty emails all received attention first. Loyalty,
+the mug points out, should count for something.
 
-## Run
+## The text
 
-```bash
+> hey, it's me — your mug, empty since 11, ring and all. you watered the plant, fed Greg's ego, answered 40 emails. 3pm. refill the loyal one.
+
+140 characters, within the 160-character limit for the text.
+
+## Running
+
+```sh
 python3 main.py
 ```
 
-Writes the text to `/output/entry.txt` (falling back to local `output/entry.txt`), validates it is a single line within the 160-character cap, and prints it with its character count.
+The program vets the message (single line, no padding, inside
+the character limit), writes it to `/output/entry.txt` for the
+judge with a local `output/` fallback for development machines,
+and prints what it sent. Pure Python 3 standard library.
+
+## Bounty
+
+Entered in make.fun's "Empty Mug, 3 PM: One Text, 160
+Characters":
+https://make.fun/bounty/u-luna-dev-empty-mug-3-pm-one-text-160-characters-0d011255
+
+MIT licensed; see `LICENSE`.
+
+Greg's ego remains, regrettably, fully hydrated.
